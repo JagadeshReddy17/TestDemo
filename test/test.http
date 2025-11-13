@@ -1,0 +1,18 @@
+
+## server URl and endpoint of the entity
+ POST http://localhost:4004/odata/v4/employee/emp  
+ Content-Type: application/json
+
+{
+
+"name": "Jagadesh",
+"age": "2002-05-17",
+"email":"jagadesh.143@gmail.com",
+"address":"kadapa"
+
+}
+
+
+###
+##
+GET http://localhost:4004/odata/v4/employee/emp
